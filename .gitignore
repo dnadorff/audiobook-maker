@@ -1,0 +1,7 @@
+# Audiobooks and books made with the tool stay out of the repository
+*(audiobook)/
+*.m4b
+*.m4a
+*.epub
+.DS_Store
+__pycache__/
